@@ -77,11 +77,7 @@ export const EXCHANGES = [
   { key: "matchbook", name: "Matchbook", commission: 0.02 },
 ];
 
-export const ACCA_REFERENCE_BOOKMAKERS = [
-  "williamhill",
-  "paddypower",
-  "ladbrokes_uk",
-];
+export const ACCA_REFERENCE_BOOKMAKERS = ["betfred_uk"];
 
 export const BOOKMAKERS = `pinnacle,${EXCHANGES.map((e) => e.key).join(
   ","

@@ -65,6 +65,9 @@ export const buildLegCandidates = (
         }
       }
 
+      // Betfred is the only reference bookmaker: skip selections it does not price
+      if (refPrice === null) continue;
+
       const valueRatio = refPrice ? refPrice / pinnacleFair : null;
       const effectivePrice = refPrice ?? pinnacleFair;
 
